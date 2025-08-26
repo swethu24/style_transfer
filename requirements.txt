@@ -1,0 +1,7 @@
+torch
+torchvision
+tensorflow
+tensorflow_hub
+Pillow
+numpy
+tensorflow-addons
